@@ -130,3 +130,23 @@ input[type="range"] {
     color: var(--error);
     font-size: 0.9rem;
 }
+
+.strength {
+    height: 8px;
+    margin-top: 16px;
+    border-radius: 4px;
+    background: var(--border);
+    overflow: hidden;
+}
+
+#strength-bar {
+    height: 100%;
+    width: 0;
+    transition: width 0.3s, background 0.3s;
+}
+
+#strength-text {
+    margin: 8px 0 0;
+    color: var(--muted);
+    font-size: 0.9rem;
+}
