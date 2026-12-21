@@ -1,9 +1,9 @@
-from flask import Flask,request,jsonify
+from flask import Flask,request,jsonify,render_template
 from passwords import generate_password
 app= Flask(__name__)
 @app.route("/")
 def home():
-    return "Hello , SecurePass!"
+    return render_template("index.html")
 
 @app.route("/about")
 def about():

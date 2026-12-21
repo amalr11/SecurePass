@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecurePass</title>
+</head>
+<body>
+    <h1>SecurePass</h1>
+    <p>Generate a strong, random password.</p>
+
+    <label for="length">Length: <span id="length-value">12</span></label>
+    <input type="range" id="length" min="4" max="64" value="12">
+
+    <div>
+        <label><input type="checkbox" id="upper" checked> Uppercase (A-Z)</label>
+        <label><input type="checkbox" id="lower" checked> Lowercase (a-z)</label>
+        <label><input type="checkbox" id="digits" checked> Numbers (0-9)</label>
+        <label><input type="checkbox" id="symbols" checked> Symbols (!@#)</label>
+    </div>
+
+    <button id="generate-btn">Generate</button>
+
+    <div>
+        <input type="text" id="password" readonly>
+        <button id="copy-btn">Copy</button>
+    </div>
+
+    <p id="message"></p>
+</body>
+</html>
