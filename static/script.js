@@ -27,3 +27,21 @@ generateBtn.addEventListener("click",async function(){
         message.textContent=data.error;
     }
 });
+
+const copyBtn=document.getElementById("copy-btn");
+copyBtn.addEventListener("click",async function(){
+    if(passwordBox.value===""){
+        message.textContent="Generate a Password first";
+        return;
+    }
+
+    try{
+        await navigator.clipboard.writeText(passwordBox.value);
+        copyBtn.textContent="Copied!";
+        setTimeout(function(){
+            copyBtn.textContent="Copy";
+        },1500);
+    }catch(error){
+        message.textContent="Could not copy ,Select the text and press Ctrl+C";
+    }
+});
