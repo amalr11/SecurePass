@@ -109,6 +109,9 @@ input[type="range"] {
     color: var(--text);
     font-family: Consolas, monospace;
     font-size: 1rem;
+    resize: none;
+    word-break: break-all;
+    line-height: 1.4;
 }
 
 .secondary {
