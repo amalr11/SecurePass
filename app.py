@@ -11,7 +11,11 @@ def about():
 
 @app.route("/generate")
 def generate():
-    length = int(request.args.get("length", 12))
+    try:
+        length = int(request.args.get("length", 12))
+    except ValueError:
+        return jsonify({"error": "Length must be a number"}), 400
+
     use_upper = request.args.get("upper", "true") == "true"
     use_lower = request.args.get("lower", "true") == "true"
     use_digits = request.args.get("digits", "true") == "true"
